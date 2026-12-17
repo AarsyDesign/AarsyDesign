@@ -2,94 +2,70 @@
 
 <img src="https://raw.githubusercontent.com/AarsyDesign/AarsyDesign/main/assets/header.svg" alt="AarsyDesign" width="100%">
 
-<img src="https://raw.githubusercontent.com/AarsyDesign/AarsyDesign/main/assets/typing.svg" alt="Web Designer • Front-End Developer • Flutter Builder • Tinkerer with AI Agents" width="100%">
-
 <br><br>
 
 [![Profile](https://img.shields.io/badge/%40AarsyDesign-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AarsyDesign)
-[![Web Design](https://img.shields.io/badge/Web-Design-58a6ff?style=for-the-badge&logo=html5&logoColor=white)](#-what-i-build)
-[![Flutter](https://img.shields.io/badge/Flutter-Apps-02569B?style=for-the-badge&logo=flutter&logoColor=white)](#-what-i-build)
-[![Python](https://img.shields.io/badge/Python-AI_Agents-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-what-i-build)
-[![Open to collab](https://img.shields.io/badge/Open_to-Collaboration-3fb950?style=for-the-badge&logo=git&logoColor=white)](https://github.com/AarsyDesign?tab=repositories)
+[![Indonesia](https://img.shields.io/badge/Pontianak-Indonesia-3fb950?style=for-the-badge)](#-tentang)
+[![Open Source](https://img.shields.io/badge/Open-Source-d4af37?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](#-produk)
 
 </div>
 
 ---
 
-### 👋 Hey there
+### 👋 Halo
 
-I'm **@AarsyDesign** — I design on the web, ship small apps that solve real problems, and lately I build multi-agent AI things.
-Everything here is built for a reason: a business that needed it, a community that used it, or a "can this actually work?" itch I had to scratch.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=550&lines=%3E+design+it;+%3E+build+it;+%3E+automate+it;+%3E+ship+it" alt="design, build, automate, ship">
+Saya **Arsyad** — builder dan operator SaaS dari Pontianak, Indonesia. Siang mencetak roster, malam membangun dan mengurus produk digital sendiri. Prinsipnya sederhana: **jadi dulu**, dipakai orang sungguhan, baru dirapikan. Tanpa metrik palsu, tanpa fitur karangan.
 
 ---
 
-### 🧠 Who I am
+### 📜 Tentang
 
-```yaml
-handle: AarsyDesign
-focus: [Web Design, Front-End, Flutter, AI Agents]
-now: Building Aether-Office — an autonomous multi-agent AI office
-learning: [HTML/CSS/JS → Python, multi-agent systems]
-vibe: "README-heavy, ships for real, hates AI slop"
-assistant: Mizan 🤖 (keeps the repo notes honest)
+```text
+a1b2c3d  Membangun PushNotif — Web Push untuk aplikasi web Indonesia
+e4f5a6b  Membangun PushDM — kelola semua sosmed dalam satu aplikasi
+c7d8e9f  Membangun KasirWarga — kasir warung gratis, tanpa daftar
+b0a1c2d  Membangun Kalam — aplikasi operator kajian, open source MIT
+f3e2d1c  Mengurus Rosterra — roster beton dari Pontianak untuk Kalbar
 ```
 
 ---
 
-### 🛠️ Tech I work with
+### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="web stack">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,tailwind" alt="backend dan web">
   <br>
-  <img src="https://skillicons.dev/icons?i=dart,flutter,firebase,supabase" alt="mobile stack">
+  <img src="https://skillicons.dev/icons?i=rust,tauri,dart,flutter" alt="desktop dan mobile">
   <br>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,git,github,vercel,cloudflare,postman,figma" alt="tooling">
+  <img src="https://skillicons.dev/icons?i=sqlite,postgres,docker,cloudflare,git,github" alt="data dan infra">
 </p>
 
 ---
 
-### 📌 What I build
+### 📌 Produk
 
-| | Project | What it is |
+| | Produk | Tentang |
 |:-:|---|---|
-| 🏢 | [**Aether-Office**](https://github.com/AarsyDesign/Aether-Office) | Autonomous multi-agent AI office — 47 agents, 8 departments, DAG planner, automatic LLM failover |
-| 🕌 | [**Dkas-Portal**](https://github.com/AarsyDesign/Dkas-Portal) | Public portal: 32,400+ audio kajian & 2,350+ kitab PDF, client-side search <10ms, PWA |
-| 💎 | [**Racun-Cuan-ID**](https://github.com/AarsyDesign/Racun-Cuan-ID) | Shopee affiliate automation — Chrome scraper, SubID links, scheduled Pinterest & Telegram posting |
-| 🥟 | [**Dimcam**](https://github.com/AarsyDesign/Dimcam) | Flutter POS/ops app for a local dimsum business — stok, HPP, hutang, laporan PDF, 12 tests |
-| 📻 | [**Radio Broadcaster**](https://github.com/AarsyDesign/radio-taqriibussunnah-broadcaster) | Android broadcaster for SHOUTcast/Icecast — recorder, upload queue, AI transcript scaffold |
+| 🔔 | [**PushNotif**](https://pushnotif.biz.id) | Web Push untuk aplikasi web — kirim notifikasi ke pengguna, bayar per push, tanpa langganan bulanan |
+| 💬 | [**PushDM**](https://pushdm.biz.id) | Kelola semua media sosial dalam satu aplikasi — planner, inbox, dan otomasi DM |
+| 🧾 | [**KasirWarga**](https://kasirwarga.biz.id) | Aplikasi kasir warung gratis tanpa daftar, jalan offline, cetak struk Bluetooth, catat kasbon — juga di [Microsoft Store](https://apps.microsoft.com/detail/9NMCX1JL8901) |
+| 🎙️ | [**Kalam**](https://github.com/AarsyDesign/kalam) | Aplikasi operator kajian Windows (Tauri + Rust): rekam lokal aman, siaran ke AzuraCast, Shoutcast, dan RTMP Telegram, transkrip catatan kajian. Open source MIT, kontribusi dibuka |
+| 🧱 | [**Rosterra**](https://facebook.com/rosterra.pnk) | Roster beton 20×20 dari Pontianak, kirim se-Kalimantan Barat |
 
 ---
 
-### 📊 GitHub stats
+### 🔭 Sedang dikerjakan
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AarsyDesign&show_icons=true&hide_border=true&theme=github_dark&icon_color=58a6ff&rank_icon=github" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AarsyDesign&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages">
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=AarsyDesign&theme=github-dark&hide_border=true" alt="GitHub streak">
-</p>
-
----
-
-### 🔭 Currently
-
-- 🧩 Scaling **Aether-Office** through its phase roadmap (docs/phases 1 → 6)
-- 📱 Wrapping up the **Radio Broadcaster** release candidate
-- 🤖 Teaching **Mizan** everything about this org's repos
+- 🧾 KasirWarga dan Rosterra — fokus utama saat ini
+- 🎙️ Kalam — uji lapangan bersama operator kajian, feedback dibuka
+- 🔔 PushNotif dan PushDM — berjalan dengan sistem yang ada, menunggu peninjauan Meta
 
 ---
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/AarsyDesign" alt="commit graph">
+**⚡ Jadi dulu. Dipakai orang. Baru dirapikan.**
 
-**⚡ Built by hand. Reviewed by Mizan. Shipped when it works.**
-
-[![Profile](https://img.shields.io/badge/-Visit_Profile-0D1117?style=for-the-badge&logo=github)](https://github.com/AarsyDesign)
 [![Repos](https://img.shields.io/badge/-Repositories-1f6feb?style=for-the-badge&logo=git)](https://github.com/AarsyDesign?tab=repositories)
 
 </div>
